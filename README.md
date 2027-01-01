@@ -1,14 +1,5 @@
-# College-Assignment1
-
-##Team Members
--Student A
--Student B
--Student C
-##Tools Used
--GitHub
--Agile Board
--Maekdown
-##Branching Strategy
--main:stable code
--feature branches:individual features
+#Team Members
+1.Member 1
+2.Member 2
+3.Member 3
 
